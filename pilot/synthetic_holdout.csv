@@ -1,0 +1,13 @@
+shift_id,item_id,label,arrival_ms,deadline_ms,fast_score,fast_ready_ms,fast_queue_ms,review_score,review_ready_ms,review_queue_ms,removed
+SYNTHETIC-B,B1,positive,0,50,0.70,50,20,0.82,46,8,no
+SYNTHETIC-B,B2,positive,100,150,0.60,140,2,0.68,150,7,yes
+SYNTHETIC-B,B3,positive,200,250,0.84,220,0,0.97,265,35,unknown
+SYNTHETIC-B,B4,positive,300,350,0.20,320,0,0.40,331,0,unknown
+SYNTHETIC-B,B5,positive,400,450,0.69,420,0,0.72,445,10,yes
+SYNTHETIC-B,B6,negative,500,550,0.90,520,1,0.20,540,0,no
+SYNTHETIC-B,B7,negative,600,650,0.80,629,0,0.98,661,30,no
+SYNTHETIC-B,B8,negative,700,750,0.40,720,0,0.65,739,5,no
+SYNTHETIC-B,B9,unknown,800,850,0.90,820,2,0.95,833,0,unknown
+SYNTHETIC-B,B10,unknown,900,950,0.30,920,0,0.30,938,8,no
+SYNTHETIC-B,B11,negative,1000,1050,0.20,1030,3,,,,yes
+SYNTHETIC-B,B12,,1100,1150,,,,0.55,1120,0,

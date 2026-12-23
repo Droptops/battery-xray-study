@@ -1,0 +1,8 @@
+shift_id,item_id,label,arrival_ms,deadline_ms,fast_score,fast_ready_ms,fast_queue_ms,review_score,review_ready_ms,review_queue_ms,removed
+SYNTHETIC-A,A1,positive,0,50,0.90,32,2,0.90,49,4,yes
+SYNTHETIC-A,A2,positive,100,150,0.70,140,10,0.65,150,6,no
+SYNTHETIC-A,A3,positive,200,250,0.60,230,1,0.85,251,20,unknown
+SYNTHETIC-A,A4,negative,300,350,0.80,330,0,0.65,340,0,no
+SYNTHETIC-A,A5,negative,400,450,0.60,431,0,0.55,430,0,no
+SYNTHETIC-A,A6,unknown,500,550,0.20,530,0,0.60,538,2,unknown
+SYNTHETIC-A,A7,negative,600,650,0.99,651,30,,,,no
